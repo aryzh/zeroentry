@@ -31,7 +31,7 @@ Connecting the CRM to Claude was the main reason we built ZeroEntry. It is an MC
 
 Claude reads your mail and calendar with its own Gmail and Google Calendar connectors and writes the result here. Emails are matched by message id and calendar events by event id, so a daily run does not create duplicates. Every change shows in the record's history under your name.
 
-The last request uses [Realtimer](https://realtimer.ai), our AI assistant for sales calls. On the Pro plan it saves the text of each call (never the audio), and Claude reads it through the Realtimer connector: it adds a summary note, turns the agreed next steps into tasks with dates and moves the deal if the stage changed.
+The last request uses [Realtimer](https://realtimer.ai), our AI assistant for sales and recruitment calls. On the Pro plan it saves the text of each call (never the audio), and Claude reads it through the Realtimer connector: it adds a summary note, turns the agreed next steps into tasks with dates and moves the deal if the stage changed.
 
 ### 2. Built for LinkedIn outreach from many profiles
 
