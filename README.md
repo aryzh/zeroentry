@@ -10,6 +10,10 @@ ZeroEntry is a free CRM that runs on your own Cloudflare account. Claude reads y
 
 Our sales team at [Hiretop](https://hiretop.com) moved to ZeroEntry after about eight years on Pipedrive. It holds our real data: 5,212 deals and 5,200 people.
 
+![A new lead from a LinkedIn link in one window, then a stage move and Undo. Demo data.](images/demo.gif)
+
+*Demo data: a new lead from a LinkedIn link in one window, then a stage move and Undo.*
+
 ## Who it's for
 
 - Small B2B sales and recruitment teams that write to leads on LinkedIn, often from several profiles.
